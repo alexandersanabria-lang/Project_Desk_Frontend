@@ -62,3 +62,7 @@ npm install
 | Variable | Uso |
 |---|---|
 | `API_URL` | URL de la API sin `/api` (por defecto `http://localhost:4000`). Solo la usa el servidor de Next.js |
+
+## Tareas y reglas del equipo
+
+Las tareas de cada integrante y las reglas obligatorias para trabajar en este repositorio están en [`ROADMAP.md`](ROADMAP.md).

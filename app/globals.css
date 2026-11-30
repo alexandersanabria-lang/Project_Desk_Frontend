@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* Tipografía de la app (Inter, cargada en app/layout.tsx) */
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Paleta: fondo gris muy claro, superficies blancas y un solo color de acento (índigo) */
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
+
+/* Controles de formulario: mismo aspecto en toda la app */
+@layer components {
+  .control {
+    @apply block w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900
+      shadow-xs transition placeholder:text-slate-400
+      focus:border-indigo-500 focus:outline-none focus:ring-3 focus:ring-indigo-500/15
+      disabled:cursor-not-allowed disabled:bg-slate-100;
+  }
+  .control[aria-invalid="true"] {
+    @apply border-rose-400 focus:border-rose-500 focus:ring-rose-500/15;
+  }
+}

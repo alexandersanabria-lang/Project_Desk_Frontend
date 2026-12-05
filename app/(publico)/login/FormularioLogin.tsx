@@ -4,6 +4,7 @@ import { useActionState } from "react";
 import { iniciarSesion } from "@/app/acciones/auth";
 import { BotonEnviar } from "@/components/ui/Boton";
 import { Campo, MensajeError } from "@/components/ui/Campo";
+import { CampoClave } from "@/components/ui/CampoClave";
 
 export function FormularioLogin() {
   const [resultado, enviar] = useActionState(iniciarSesion, null);
@@ -14,7 +15,7 @@ export function FormularioLogin() {
         <input id="correo" name="correo" type="email" required autoComplete="email" placeholder="nombre@empresa.com" className="control" />
       </Campo>
       <Campo etiqueta="Contraseña" htmlFor="clave">
-        <input id="clave" name="clave" type="password" required autoComplete="current-password" className="control" />
+        <CampoClave id="clave" name="clave" required autoComplete="current-password" />
       </Campo>
       <MensajeError mensaje={resultado?.error} />
       <BotonEnviar className="w-full" textoCargando="Ingresando…">

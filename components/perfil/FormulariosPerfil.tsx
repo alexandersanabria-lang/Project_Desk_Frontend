@@ -3,6 +3,7 @@
 import { actualizarPerfil, cambiarClave } from "@/app/acciones/auth";
 import { BotonEnviar } from "@/components/ui/Boton";
 import { Campo, MensajeError } from "@/components/ui/Campo";
+import { CampoClave } from "@/components/ui/CampoClave";
 import { useFormularioAccion } from "@/components/ui/useFormularioAccion";
 import { NOMBRE_ROL } from "@/lib/formato";
 import type { Usuario } from "@/lib/tipos";
@@ -37,13 +38,13 @@ export function FormularioClave() {
   return (
     <form action={enviar} className="space-y-4 p-5">
       <Campo etiqueta="Contraseña actual" htmlFor="claveActual">
-        <input id="claveActual" name="claveActual" type="password" required autoComplete="current-password" className="control" />
+        <CampoClave id="claveActual" name="claveActual" required autoComplete="current-password" />
       </Campo>
       <Campo etiqueta="Nueva contraseña" htmlFor="claveNueva" ayuda="Mínimo 8 caracteres.">
-        <input id="claveNueva" name="claveNueva" type="password" required minLength={8} maxLength={72} autoComplete="new-password" className="control" />
+        <CampoClave id="claveNueva" name="claveNueva" required minLength={8} maxLength={72} autoComplete="new-password" />
       </Campo>
       <Campo etiqueta="Confirmar nueva contraseña" htmlFor="confirmarClave">
-        <input id="confirmarClave" name="confirmarClave" type="password" required minLength={8} maxLength={72} autoComplete="new-password" className="control" />
+        <CampoClave id="confirmarClave" name="confirmarClave" required minLength={8} maxLength={72} autoComplete="new-password" />
       </Campo>
       <MensajeError mensaje={resultado?.error} />
       <div className="flex justify-end">

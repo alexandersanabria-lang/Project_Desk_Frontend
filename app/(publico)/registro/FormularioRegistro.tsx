@@ -4,6 +4,7 @@ import { useActionState } from "react";
 import { registrarse } from "@/app/acciones/auth";
 import { BotonEnviar } from "@/components/ui/Boton";
 import { Campo, MensajeError } from "@/components/ui/Campo";
+import { CampoClave } from "@/components/ui/CampoClave";
 
 export function FormularioRegistro() {
   const [resultado, enviar] = useActionState(registrarse, null);
@@ -17,10 +18,10 @@ export function FormularioRegistro() {
         <input id="correo" name="correo" type="email" required autoComplete="email" placeholder="nombre@empresa.com" className="control" />
       </Campo>
       <Campo etiqueta="Contraseña" htmlFor="clave" ayuda="Mínimo 8 caracteres.">
-        <input id="clave" name="clave" type="password" required minLength={8} maxLength={72} autoComplete="new-password" className="control" />
+        <CampoClave id="clave" name="clave" required minLength={8} maxLength={72} autoComplete="new-password" />
       </Campo>
       <Campo etiqueta="Confirmar contraseña" htmlFor="confirmarClave">
-        <input id="confirmarClave" name="confirmarClave" type="password" required minLength={8} maxLength={72} autoComplete="new-password" className="control" />
+        <CampoClave id="confirmarClave" name="confirmarClave" required minLength={8} maxLength={72} autoComplete="new-password" />
       </Campo>
       <MensajeError mensaje={resultado?.error} />
       <BotonEnviar className="w-full" textoCargando="Creando cuenta…">

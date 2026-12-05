@@ -46,7 +46,7 @@ Usuarios de prueba (clave `Demo12345`): `admin@projectdesk.com` · `lider@projec
 
 ### Alexander · Autenticación y seguridad
 
-- [ ] **F1.1 · Mostrar u ocultar la contraseña** · rama `feature/alexander-ver-clave` · 2 dic
+- [x] **F1.1 · Mostrar u ocultar la contraseña** · rama `feature/alexander-ver-clave` · 2 dic
   - Crear `components/ui/CampoClave.tsx`: un campo de contraseña con un botón de ojo (`Eye` / `EyeOff` de lucide-react) para mostrarla u ocultarla.
   - Usarlo en el login, el registro y el perfil (`app/(publico)/login/`, `app/(publico)/registro/`, `components/perfil/FormulariosPerfil.tsx`).
   - **Terminado cuando:** los tres formularios lo usan y el botón tiene `aria-label` ("Mostrar contraseña" / "Ocultar contraseña").

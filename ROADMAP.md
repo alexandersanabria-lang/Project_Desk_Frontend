@@ -51,7 +51,7 @@ Usuarios de prueba (clave `Demo12345`): `admin@projectdesk.com` · `lider@projec
   - Usarlo en el login, el registro y el perfil (`app/(publico)/login/`, `app/(publico)/registro/`, `components/perfil/FormulariosPerfil.tsx`).
   - **Terminado cuando:** los tres formularios lo usan y el botón tiene `aria-label` ("Mostrar contraseña" / "Ocultar contraseña").
 
-- [ ] **F1.2 · Requisitos de la contraseña al registrarse** · rama `feature/alexander-requisitos-clave` · 3 dic · *necesita B1.2*
+- [x] **F1.2 · Requisitos de la contraseña al registrarse** · rama `feature/alexander-requisitos-clave` · 3 dic · *necesita B1.2*
   - En el registro, debajo de la contraseña, mostrar la lista "8 caracteres o más · al menos una letra · al menos un número", y marcar cada requisito en verde mientras se escribe.
   - El botón "Crear cuenta" se mantiene; si falta un requisito, la API devuelve el error y se muestra como hasta ahora.
   - **Terminado cuando:** los requisitos cambian de color al escribir y coinciden con la validación de la API (B1.2).
